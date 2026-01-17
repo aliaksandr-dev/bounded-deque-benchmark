@@ -1,0 +1,21 @@
+{
+  "name": "bounded-deque-benchmark",
+  "version": "1.0.0",
+  "description": "A TypeScript repository demonstrating and benchmarking different BoundedDeque implementations.",
+  "scripts": {
+    "benchmark": "npx ts-node benchmark.ts"
+  },
+  "keywords": [
+    "typescript",
+    "deque",
+    "bounded-deque",
+    "data-structures",
+    "benchmark",
+    "performance"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.1.6"
+  }
+}
